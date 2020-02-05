@@ -6,7 +6,7 @@ All element updates are done by this method:
 This method is called once for every element (ie. vpn symbol, time and date, battery percentage...) 
 
 ### the first argument 
-is an object of type _UIStatusBarItemUpdate, it contains update information of the entire status bar, which is somewhat inefficient for passing irrelevant information, but who am I too say..
+is an object of type _UIStatusBarItemUpdate, it contains update information of the entire status bar, which is somewhat inefficient for passing irrelevant information, but who am I to say..
 
 ### the second argument 
 specifies the receiver of the update, which are the time, battery, cellular, wifi..etc elements. 
